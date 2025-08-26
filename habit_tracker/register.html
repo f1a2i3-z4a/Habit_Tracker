@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Register - Gamified Habit Tracker</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    form { max-width: 400px; margin: auto; }
+    input, select, button { width: 100%; padding: 10px; margin: 5px 0; }
+  </style>
+</head>
+   <link rel="stylesheet" href="assets/css/style.css">
+
+<body>
+  <h2>Register</h2>
+  <form action="auth/register.php" method="POST" enctype="multipart/form-data">
+    Name:<br>
+    <input type="text" name="name" required><br>
+
+    Email:<br>
+    <input type="email" name="email" required placeholder="example@gmail.com"><br>
+
+    Password:<br>
+    <input type="password" name="password" required placeholder="Min 8 chars, upper, lower, number, symbol"><br>
+
+    Age:<br>
+    <input type="number" name="age" required><br>
+
+    Gender:<br>
+    <select name="gender" required>
+      <option value="">Select</option>
+      <option value="Male">Male</option>
+      <option value="Female">Female</option>
+    </select><br>
+
+    Weight (kg):<br>
+    <input type="number" name="weight" required><br>
+
+    Upload Photo:<br>
+    <input type="file" name="photo" accept="image/*"><br>
+
+    Goal:<br>
+    <select name="goal" required>
+      <option value="">Select Goal</option>
+      <option value="Weight Loss">Weight Loss</option>
+      <option value="Weight Gain">Weight Gain</option>
+      <option value="Stamina">Stamina</option>
+      <option value="Flexibility">Flexibility</option>
+      <option value="Core Strength">Core Strength</option>
+    </select><br>
+
+    <button type="submit">Register</button>
+  </form>
+  <p>Already have an account? <a href="login.html">Login Here</a></p>
+</body>
+</html>
